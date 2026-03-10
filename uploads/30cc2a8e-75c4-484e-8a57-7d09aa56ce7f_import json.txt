@@ -1,0 +1,23 @@
+import json
+
+# Simulated AI Response from a model
+ai_raw_output = "{'user_name': 'Cyberdude', 'safety_score': 0.95, 'status': 'active'" # Bug 1: Missing closing bracket & wrong quotes for JSON
+
+def process_ai_data(data):
+    # Bug 2: Trying to parse invalid JSON string
+    parsed_data = json.loads(data)
+    
+    score = parsed_data['safety_score']
+    
+    # Bug 3: Logical Flaw - Comparing string with integer (if score was a string) 
+    # and a common indent error below
+    if score > 0.5:
+    print("Security Check: Passed") # Bug 4: IndentationError
+    else:
+        print("Security Check: Failed")
+
+    return parsed_data['user_name']
+
+# Bug 5: Calling function with a variable that might not exist or wrong name
+result = process_ai_data(ai_raw_output)
+print("Final Result: " + reslt) # Bug 6: Typo in variable name 'reslt'

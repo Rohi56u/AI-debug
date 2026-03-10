@@ -1,0 +1,29 @@
+[
+  {
+    "type": "project_analysis",
+    "files": 1,
+    "health": 60,
+    "issues": 3,
+    "model": "llama-3.3-70b-versatile",
+    "ts": 1771598659522
+  },
+  {
+    "type": "batch",
+    "files": 1,
+    "bugs": 6,
+    "model": "llama-3.3-70b-versatile",
+    "avgMs": 2224,
+    "ts": 1771598585982
+  },
+  {
+    "type": "file",
+    "name": "import json.txt",
+    "lang": "Text",
+    "bugs": 6,
+    "security": 80,
+    "quality": 90,
+    "ms": 2224,
+    "model": "llama-3.3-70b-versatile",
+    "ts": 1771598585890
+  }
+]
